@@ -41,14 +41,7 @@ The tools and technologies used in this course may include:
 COM243-Advanced-Machine-Learning/
 │
 ├── Activities/
-│   └── Course activities and exercises
-│
-├── Projects/
-│   └── Course-related projects
-│
-├── Resources/
-│   └── Additional learning materials
-│
+│   └── Course activities and exercises│
 └── README.md
 ```
 
